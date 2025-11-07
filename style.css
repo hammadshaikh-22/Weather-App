@@ -1,0 +1,68 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #74b9ff, #0984e3);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .weather-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            width: 300px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        label {
+            font-size: 1rem;
+        }
+
+        input {
+            margin-top: 10px;
+            padding: 0.6rem;
+            width: 100%;
+            border: none;
+            outline: none;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        button {
+            margin-top: 15px;
+            background-color: #00cec9;
+            border: none;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #01a3a4;
+        }
+
+        #result {
+            margin-top: 1.5rem;
+            font-size: 1.2rem;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 1rem;
+            border-radius: 10px;
+        }
